@@ -1,9 +1,10 @@
-import { Suspense }      from 'react'
-import { CompanyHero }   from './_components/CompanyHero'
-import { TabNav }        from './_components/TabNav'
-import { TabPanel }      from './_components/TabPanel'
-import { Sidebar }       from './_components/Sidebar'
-import { Footer }        from './_components/Footer'
+import { Suspense }         from 'react'
+import { CompanyHero }      from './_components/CompanyHero'
+import { TabNav }           from './_components/TabNav'
+import { TabPanel }         from './_components/TabPanel'
+import { Sidebar }          from './_components/Sidebar'
+import { Footer }           from './_components/Footer'
+import { MobileBottomNav }  from '@/components/layout/MobileBottomNav'
 
 /**
  * Company Page — server component shell.
@@ -36,6 +37,7 @@ export default function CompanyPage() {
         </div>
       </main>
       <Footer />
+      <MobileBottomNav />
     </div>
   )
 }
