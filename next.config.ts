@@ -5,6 +5,7 @@ const nextConfig: NextConfig = {
     remotePatterns: [
       { protocol: 'https', hostname: 'images.unsplash.com' },
       { protocol: 'https', hostname: 'i.pinimg.com'        },
+      { protocol: 'https', hostname: 'www.throne8.com'     },
     ],
     // When you move to your own CDN, add hostname here
     formats: ['image/avif', 'image/webp'],
